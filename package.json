@@ -1,0 +1,70 @@
+{
+  "name": "react-native-deep-link-handler",
+  "version": "1.0.0",
+  "description": "A comprehensive deep linking solution for React Native",
+  "main": "lib/commonjs/index.js",
+  "module": "lib/module/index.js",
+  "types": "lib/typescript/index.d.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "files": [
+    "src",
+    "lib",
+    "!**/__tests__",
+    "!**/__fixtures__",
+    "!**/__mocks__"
+  ],
+  "scripts": {
+    "typescript": "tsc --noEmit",
+    "lint": "eslint \"**/*.{js,ts,tsx}\"",
+    "prepare": "bob build",
+    "release": "release-it"
+  },
+  "keywords": [
+    "react-native",
+    "deep-linking",
+    "deep-link",
+    "universal-links",
+    "app-links",
+    "navigation",
+    "routing",
+    "deferred-deep-linking"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oluseyi-ged/react-native-deep-link-handler.git"
+  },
+  "author": "Oluwaseyi Roy <oluseyi.ged@gmail.com> (https://github.com/oluseyi-ged)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/oluseyi-ged/react-native-deep-link-handler/issues"
+  },
+  "homepage": "https://github.com/oluseyi-ged/react-native-deep-link-handler#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devDependencies": {
+    "@react-native/eslint-config": "^0.74.0",
+    "@types/react": "^18.2.44",
+    "@types/react-native": "^0.73.0",
+    "eslint": "^8.51.0",
+    "react": "^18.2.0",
+    "react-native": "^0.74.0",
+    "react-native-builder-bob": "^0.23.2",
+    "release-it": "^17.0.0",
+    "typescript": "^5.2.2"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "react-native-builder-bob": {
+    "source": "src",
+    "output": "lib",
+    "targets": [
+      "commonjs",
+      "module",
+      "typescript"
+    ]
+  }
+}
