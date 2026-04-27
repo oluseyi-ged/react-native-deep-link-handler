@@ -8,6 +8,9 @@ export {
   buildDeepLink,
 } from './builder';
 
+// Hooks exports
+export { useDeepLinkHandler, useDeepLinkEvents } from './hooks';
+
 // Adapter exports
 export {
   createReactNavigationAdapter,
