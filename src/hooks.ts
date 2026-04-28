@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import type { LinkHandlerOptions, NavigationAdapter, DeepLinkHandler } from './types';
-import { createDeepLinkHandler } from './handlers';
+import type { LinkHandlerOptions, NavigationAdapter } from './types';
+import { createDeepLinkHandler, DeepLinkHandler } from './handlers';
 
 /**
  * React hook to easily set up deep link handling

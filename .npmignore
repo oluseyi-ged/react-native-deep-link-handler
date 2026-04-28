@@ -1,0 +1,37 @@
+# Source files - keep for React Native source resolution
+# src/
+
+# Build tools
+tsconfig.json
+.eslintrc.js
+babel.config.js
+
+# Tests and examples
+__tests__/
+__mocks__/
+__fixtures__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Development files
+.vscode/
+.idea/
+*.log
+.DS_Store
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.circleci/
+
+# Misc
+node_modules/
+coverage/
+.env
+.env.local
