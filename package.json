@@ -1,5 +1,5 @@
 {
-  "name": "react-native-deep-link-handler",
+  "name": "react-native-deeplink-manager",
   "version": "1.0.0",
   "description": "A comprehensive deep linking solution for React Native",
   "main": "lib/commonjs/index.js",

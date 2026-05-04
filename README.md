@@ -1,4 +1,4 @@
-# react-native-deep-link-handler
+# react-native-deeplink-manager
 
 A comprehensive deep linking solution for React Native that handles everything related to deep linking - from parsing URLs to navigation integration.
 
@@ -16,9 +16,9 @@ A comprehensive deep linking solution for React Native that handles everything r
 ## Installation
 
 ```bash
-npm install react-native-deep-link-handler
+npm install react-native-deeplink-manager
 # or
-yarn add react-native-deep-link-handler
+yarn add react-native-deeplink-manager
 ```
 
 ## Quick Start
@@ -33,7 +33,7 @@ import {
   createDeepLinkHandler,
   createReactNavigationAdapter,
   createNavigationRef,
-} from 'react-native-deep-link-handler';
+} from 'react-native-deeplink-manager';
 
 const Stack = createNativeStackNavigator();
 const navigationRef = createNavigationRef();
@@ -78,7 +78,7 @@ import { useRouter } from 'expo-router';
 import {
   createDeepLinkHandler,
   createExpoRouterAdapter,
-} from 'react-native-deep-link-handler';
+} from 'react-native-deeplink-manager';
 
 export default function Layout() {
   const router = useRouter();
@@ -181,7 +181,7 @@ const routes = [
 Generate deep links programmatically:
 
 ```tsx
-import { createDeepLinkBuilder } from 'react-native-deep-link-handler';
+import { createDeepLinkBuilder } from 'react-native-deeplink-manager';
 
 const builder = createDeepLinkBuilder('myapp', 'myapp.com');
 
@@ -245,7 +245,7 @@ if (pendingLink) {
 Create a custom navigation adapter:
 
 ```tsx
-import type { NavigationAdapter, RouteMatch } from 'react-native-deep-link-handler';
+import type { NavigationAdapter, RouteMatch } from 'react-native-deeplink-manager';
 
 const customAdapter: NavigationAdapter = async (match: RouteMatch) => {
   // Your custom navigation logic
@@ -425,7 +425,7 @@ import type {
   RouteConfig,
   RouteMatch,
   NavigationAdapter,
-} from 'react-native-deep-link-handler';
+} from 'react-native-deeplink-manager';
 ```
 
 ## License
